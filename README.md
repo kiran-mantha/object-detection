@@ -115,4 +115,4 @@ python alert_server.py
 
 ## 📄 License
 
-Licensed under the **[MIT License](LICNESE) © 2025 Kiran Mantha**.
+Licensed under the **[MIT License](./LICENSE) © 2025 Kiran Mantha**.
