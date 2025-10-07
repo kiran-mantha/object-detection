@@ -54,7 +54,7 @@ pip install -r requirements.txt
 
 ## ⚙️ Configuration
 
-Create a YAML or JSON configuration file like this:
+Configur a YAML or JSON file like this:
 
 ``` yaml
 classes_to_monitor:
@@ -70,6 +70,8 @@ Then run the detector with:
 
 ``` bash
 python object_detect.py --config config.yaml
+# (or)
+python object_detect.py --config config.json
 ```
 
 ------------------------------------------------------------------------
@@ -97,6 +99,10 @@ python object_detect.py --config config.yaml
 
 ``` bash
 python object_detect.py --config config.yaml
+```
+- In another terminal :
+```bash
+python alert_server.py
 ```
 
 ------------------------------------------------------------------------
