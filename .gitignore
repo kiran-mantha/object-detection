@@ -1,0 +1,13 @@
+# Cache
+**__pycache__/
+
+# Environments
+# .env
+venv/
+env/
+
+# Editor-specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
