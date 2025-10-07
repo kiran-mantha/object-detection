@@ -1,5 +1,11 @@
 # Object Detection Alert System
 
+![Python](https://img.shields.io/badge/Python-3.11%2B-blue?logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-vision-green?logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-Object%20Detection-orange)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-AI-yellow)
+![License: MIT](https://img.shields.io/badge/License-MIT-green)
+
 An object detection‑based alerting framework. Depending on the
 configuration, it can detect **persons**, **animals**, or any configured
 object class, raise alerts with a confirmation check, and manage alert
@@ -109,4 +115,4 @@ python alert_server.py
 
 ## 📄 License
 
-Licensed under the **MIT License © 2025 Kiran Mantha**.
+Licensed under the **[MIT License](LICNESE) © 2025 Kiran Mantha**.
