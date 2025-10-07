@@ -1,0 +1,10 @@
+{
+  "classes_to_monitor": ["person", "dog"],
+  "confidence_threshold": 0.6,
+  "confirm_time": 1.0,
+  "cooldown_time": 5.0,
+  "model_path": "yolov8n.pt",
+  "camera_index": 0,
+  "frame_width": 640,
+  "frame_height": 480
+}
