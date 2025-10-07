@@ -98,7 +98,7 @@ python object_detect.py --config config.json
 ## 🧪 Example Run
 
 ``` bash
-python object_detect.py --config config.yaml
+python object_detect.py --config config.json
 ```
 - In another terminal :
 ```bash
