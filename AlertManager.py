@@ -43,7 +43,7 @@ class AlertManager:
 
         self.active_alert_data["end_time"] = end_time.isoformat()
         self.active_alert_data["duration"] = (end_time - datetime.fromisoformat(self.active_alert_data["start_time"])).total_seconds()
-        self.active_alert_data["message"] = "person_exited"
+        self.active_alert_data["message"] = "object_exited"
         
         # Send update
         print(f"[ALERT UPDATE] Updated alert {self.active_alert_data['id']} with exit at {end_time}")
